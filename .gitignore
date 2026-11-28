@@ -1,0 +1,65 @@
+
+ / RAD Studio (VCL Application)
+# ==========================================
+
+# Binários e arquivos compilados
+*.exe
+*.dll
+*.bpl
+*.dcp
+*.dcu
+*.obj
+*.o
+*.res
+*.map
+*.rsm
+*.drc
+*.tds
+*.ilc
+*.ild
+*.ilf
+*.ils
+*.pdi
+*.lib
+*.a
+*.so
+*.dylib
+
+# Diretórios de saída padrão do Delphi
+Win32/
+Win64/
+Debug/
+Release/
+__history/
+__recovery/
+__astcache/
+
+# Arquivos locais e específicos do usuário / IDE
+*.local
+*.identcache
+*.projdata
+*.tvsconfig
+*.dsk
+*.dof
+*.cfg
+*.stat
+*.otares
+*.deployproj
+*.~*
+
+# Arquivos de ajuda e documentação gerados
+*.chm
+*.hlp
+
+# Logs e arquivos temporários
+*.log
+*.tmp
+*.bak
+*.temp
+Thumbs.db
+.DS_Store
+
+# Gerenciadores de pacotes (ex: Boss, Delphinus)
+modules/
+.boss/
+# ----------------------------
